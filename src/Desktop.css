@@ -1,0 +1,285 @@
+/* Products Section */
+.cod-products-section {
+  padding: 4rem 2rem;
+  background: #0a0f0d;
+}
+
+.cod-products-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cod-section-title {
+  font-family: "Orbitron", sans-serif;
+  margin-bottom: 1rem;
+}
+
+.cod-section-title-main {
+  display: block;
+  font-size: 2.5rem;
+  color: #ffffff;
+  letter-spacing: 3px;
+}
+
+.cod-section-title-accent {
+  display: block;
+  font-size: 3rem;
+  color: #00ff88;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+}
+
+.cod-section-subtitle {
+  color: #aaaaaa;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Category Filter */
+.cod-category-filter {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.cod-category-btn {
+  background: transparent;
+  border: 1px solid rgba(0, 255, 136, 0.2);
+  color: #cccccc;
+  padding: 0.8rem 1.5rem;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.cod-category-btn:hover,
+.cod-category-btn.active {
+  color: #00ff88;
+  border-color: #00ff88;
+  background: rgba(0, 255, 136, 0.05);
+}
+
+.cod-category-indicator {
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2px;
+  background: #00ff88;
+}
+
+/* Products Grid */
+.cod-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.cod-product-card {
+  background: rgba(20, 25, 23, 0.8);
+  border: 1px solid rgba(0, 255, 136, 0.1);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.cod-product-card:hover {
+  transform: translateY(-5px);
+  border-color: #00ff88;
+  box-shadow: 0 10px 30px rgba(0, 255, 136, 0.1);
+}
+
+.cod-product-image-container {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.cod-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.cod-product-card:hover .cod-product-image {
+  transform: scale(1.05);
+}
+
+.cod-product-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #00ff88;
+  color: #0a0f0d;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cod-product-info {
+  padding: 1.5rem;
+}
+
+.cod-product-category {
+  color: #00ff88;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cod-product-name {
+  color: #ffffff;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.cod-product-specs {
+  color: #aaaaaa;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+  min-height: 40px;
+}
+
+.cod-product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.cod-product-price {
+  display: flex;
+  align-items: baseline;
+}
+
+.cod-price-currency {
+  color: #00ff88;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.cod-price-amount {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-left: 0.2rem;
+}
+
+.cod-product-meta {
+  text-align: right;
+}
+
+.cod-rating {
+  color: #ffd700;
+  font-size: 0.9rem;
+}
+
+.cod-rating-count {
+  color: #aaaaaa;
+  font-size: 0.8rem;
+  margin-left: 0.3rem;
+}
+
+.cod-stock-status {
+  color: #00ff88;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.cod-add-to-cart {
+  width: 100%;
+  background: transparent;
+  border: 2px solid #00ff88;
+  color: #00ff88;
+  padding: 0.8rem;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.cod-add-to-cart:hover {
+  background: rgba(0, 255, 136, 0.1);
+}
+
+.cod-cart-icon {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* Pagination */
+.cod-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.cod-page-btn {
+  background: transparent;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  color: #00ff88;
+  padding: 0.8rem 1.5rem;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cod-page-btn:hover:not(:disabled) {
+  background: rgba(0, 255, 136, 0.1);
+  border-color: #00ff88;
+}
+
+.cod-page-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.cod-page-numbers {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cod-page-number {
+  background: transparent;
+  border: 1px solid rgba(0, 255, 136, 0.2);
+  color: #cccccc;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cod-page-number:hover,
+.cod-page-number.active {
+  background: #00ff88;
+  color: #0a0f0d;
+  border-color: #00ff88;
+}

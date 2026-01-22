@@ -1,0 +1,436 @@
+/* PlayStation.css - Updated version */
+
+.cod-ps5-section {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #0a0a0a 0%, #111111 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.cod-carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  position: relative;
+}
+
+.cod-carousel-wrapper {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  height: 650px;
+  display: flex;
+  align-items: center;
+}
+
+.cod-ps5-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  user-select: none;
+  cursor: grab;
+}
+
+.cod-ps5-carousel:active {
+  cursor: grabbing;
+}
+
+/* Base card styles */
+.cod-ps5-card {
+  position: absolute;
+  width: 400px;
+  height: 550px;
+  background: rgba(20, 25, 23, 0.95);
+  border: 2px solid rgba(0, 255, 136, 0.3);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Position the cards */
+.cod-ps5-card.center {
+  transform: translateX(0) scale(1);
+  z-index: 30;
+  border-color: #00ff88;
+  box-shadow:
+    0 0 60px rgba(0, 255, 136, 0.4),
+    0 0 120px rgba(0, 255, 136, 0.2);
+  cursor: default;
+  opacity: 1 !important;
+}
+
+.cod-ps5-card.left {
+  transform: translateX(-300px) scale(0.85);
+  z-index: 20;
+  opacity: 0.7;
+}
+
+.cod-ps5-card.right {
+  transform: translateX(300px) scale(0.85);
+  z-index: 20;
+  opacity: 0.7;
+}
+
+.cod-ps5-card.far-left {
+  transform: translateX(-500px) scale(0.75);
+  z-index: 10;
+  opacity: 0.4;
+}
+
+.cod-ps5-card.far-right {
+  transform: translateX(500px) scale(0.75);
+  z-index: 10;
+  opacity: 0.4;
+}
+
+/* Hover effects for non-center cards */
+.cod-ps5-card:not(.center):hover {
+  border-color: rgba(0, 255, 136, 0.6);
+  transform: scale(0.9);
+  opacity: 0.8;
+  z-index: 25;
+}
+
+/* Side arrows */
+.cod-side-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 255, 136, 0.15);
+  border: 2px solid rgba(0, 255, 136, 0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00ff88;
+  font-size: 1rem;
+  font-weight: bold;
+  opacity: 0;
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.cod-ps5-card:not(.center):hover .cod-side-arrow {
+  opacity: 1;
+  background: rgba(0, 255, 136, 0.25);
+}
+
+.left-arrow {
+  left: 15px;
+}
+
+.right-arrow {
+  right: 15px;
+}
+
+/* Image container */
+.cod-ps5-image-container {
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cod-ps5-card:not(.center) .cod-ps5-image-container {
+  height: 180px;
+}
+
+.cod-ps5-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.cod-ps5-card:hover .cod-ps5-image {
+  transform: scale(1.05);
+}
+
+/* Preview content for non-center cards */
+.cod-ps5-preview {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.cod-preview-name {
+  font-size: 1.2rem;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.cod-preview-price {
+  font-size: 1.5rem;
+  color: #00ff88;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.cod-preview-hint {
+  color: rgba(0, 255, 136, 0.7);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cod-ps5-card:not(.center):hover .cod-preview-hint {
+  opacity: 1;
+}
+
+/* Center card details */
+.cod-ps5-details {
+  padding: 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to bottom, transparent, rgba(0, 20, 13, 0.8));
+}
+
+/* Navigation buttons */
+.cod-carousel-nav {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(0, 255, 136, 0.1);
+  border: 2px solid rgba(0, 255, 136, 0.3);
+  color: #00ff88;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 40;
+  margin: 0 1rem;
+}
+
+.cod-carousel-nav:hover {
+  background: rgba(0, 255, 136, 0.2);
+  border-color: #00ff88;
+  transform: scale(1.1);
+}
+
+.cod-carousel-nav:active {
+  transform: scale(0.95);
+}
+
+/* Indicators */
+.cod-carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.cod-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(0, 255, 136, 0.2);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cod-indicator.active {
+  background: #00ff88;
+  transform: scale(1.3);
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+.cod-indicator:hover:not(.active) {
+  background: rgba(0, 255, 136, 0.4);
+  transform: scale(1.1);
+}
+
+/* Responsive design */
+@media (max-width: 1400px) {
+  .cod-ps5-card {
+    width: 360px;
+    height: 500px;
+  }
+
+  .cod-ps5-card.left {
+    transform: translateX(-250px) scale(0.85);
+  }
+
+  .cod-ps5-card.right {
+    transform: translateX(250px) scale(0.85);
+  }
+
+  .cod-ps5-card.far-left {
+    transform: translateX(-400px) scale(0.75);
+  }
+
+  .cod-ps5-card.far-right {
+    transform: translateX(400px) scale(0.75);
+  }
+}
+
+@media (max-width: 1200px) {
+  .cod-carousel-wrapper {
+    height: 580px;
+  }
+
+  .cod-ps5-card {
+    width: 320px;
+    height: 480px;
+  }
+
+  .cod-ps5-card.left,
+  .cod-ps5-card.right {
+    transform: translateX(-200px) scale(0.8);
+  }
+
+  .cod-ps5-card.right {
+    transform: translateX(200px) scale(0.8);
+  }
+
+  .cod-ps5-card.far-left {
+    transform: translateX(-320px) scale(0.7);
+  }
+
+  .cod-ps5-card.far-right {
+    transform: translateX(320px) scale(0.7);
+  }
+}
+
+@media (max-width: 992px) {
+  /* Show only 3 cards on medium screens */
+  .cod-ps5-card.far-left,
+  .cod-ps5-card.far-right {
+    display: none;
+  }
+
+  .cod-ps5-card.left {
+    transform: translateX(-180px) scale(0.85);
+  }
+
+  .cod-ps5-card.right {
+    transform: translateX(180px) scale(0.85);
+  }
+
+  .cod-ps5-section {
+    padding: 3rem 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cod-carousel-wrapper {
+    height: 500px;
+  }
+
+  .cod-ps5-card {
+    width: 280px;
+    height: 420px;
+  }
+
+  .cod-ps5-card.left {
+    transform: translateX(-150px) scale(0.8);
+  }
+
+  .cod-ps5-card.right {
+    transform: translateX(150px) scale(0.8);
+  }
+
+  .cod-ps5-image-container {
+    height: 200px;
+  }
+
+  .cod-ps5-card:not(.center) .cod-ps5-image-container {
+    height: 150px;
+  }
+
+  .cod-carousel-nav {
+    width: 50px;
+    height: 50px;
+    margin: 0 0.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  /* Show only center card on mobile */
+  .cod-ps5-card:not(.center) {
+    display: none;
+  }
+
+  .cod-ps5-card.center {
+    position: relative;
+    transform: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .cod-carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 50;
+  }
+
+  .cod-carousel-prev {
+    left: 10px;
+  }
+
+  .cod-carousel-next {
+    right: 10px;
+  }
+}
+
+/* Glow effect */
+.cod-ps5-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 255, 136, 0.1) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Sold out badge */
+.cod-ps5-soldout {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 50, 50, 0.9);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  z-index: 10;
+}
